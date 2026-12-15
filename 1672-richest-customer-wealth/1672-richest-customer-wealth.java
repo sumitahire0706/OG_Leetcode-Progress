@@ -5,9 +5,9 @@ class Solution {
             int wealth = 0;
             for(int  j=0;j<accounts[i].length;j++){
                 wealth+=accounts[i][j];
-                if(wealth>maxwealth){
+            }
+            if(wealth>maxwealth){
                     maxwealth=wealth;
-                }
             }
 
         }
