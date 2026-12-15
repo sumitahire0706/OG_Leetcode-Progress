@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0412-fizz-buzz) |
 | [2235-add-two-integers](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/2235-add-two-integers) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0258-add-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Prefix Sum
 |  |
@@ -81,5 +83,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
