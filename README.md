@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0412-fizz-buzz) |
 | [2235-add-two-integers](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/2235-add-two-integers) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0231-power-of-two) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0231-power-of-two) |
 ## String
 |  |
 | ------- |
