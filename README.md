@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0136-single-number) |
 | [0238-product-of-array-except-self](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -24,11 +25,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Ternary Search
@@ -42,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0412-fizz-buzz) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/2235-add-two-integers) |
@@ -86,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -100,4 +105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/1672-richest-customer-wealth) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
