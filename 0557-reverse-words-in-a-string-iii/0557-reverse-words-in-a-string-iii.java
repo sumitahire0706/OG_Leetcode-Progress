@@ -1,23 +1,20 @@
 class Solution {
     public String reverseWords(String s) {
-        int k = 0, m = 0;
-        String rev = "";
-        for(int i = 0; i < s.length(); i++) {
-            if(s.charAt(i) == ' ') {
-                m = i - 1;
-                while(m >= k) {
-                    rev += s.charAt(m);
-                    m--;
+        char[] arr = s.toCharArray();
+        int st = 0;
+        for(int i = 0; i <= arr.length; i++) {
+            if(i == arr.length || arr[i] == ' ') {
+                int end = i - 1;
+                while(st < end) {
+                    char temp = arr[st];
+                    arr[st] = arr[end];
+                    arr[end] = temp;
+                    st++;
+                    end--;
                 }
-                k = i + 1;
-                rev += ' ';
+                st = i + 1;
             }
         }
-        m = s.length() - 1;
-        while(m >= k) {
-            rev += s.charAt(m);
-            m--;
-        }
-        return rev;
+        return new String(arr);
     }
 }
