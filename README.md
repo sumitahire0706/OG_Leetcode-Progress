@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0412-fizz-buzz) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0709-to-lower-case](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0709-to-lower-case) |
@@ -150,4 +152,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/sumitahire0706/OG_Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
